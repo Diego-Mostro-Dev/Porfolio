@@ -53,7 +53,7 @@
     {
       "name": "Cliente: Gisa S.A.",
       "position": "Desarrollador Full Stack Freelance",
-      "url": "https://gisaweb.netlify.app/",
+      "url": "https://gisa-web.netlify.app/",
       "startDate": "2023-02-01",
       "endDate": "2023-03-01",
       "summary": "Desarrollo de la web de Gisa S.A. en colaboración con una responsable de contenidos. Implementación completa del sitio utilizando React y CSS. - Adaptación del diseño proporcionado por el cliente a formato responsive. - Implementación de secciones principales del sitio institucional. - Integración con Google Forms para recepción de postulantes. - Colaboración en la definición de la arquitectura de la información. - Puesta en producción del sitio.",
