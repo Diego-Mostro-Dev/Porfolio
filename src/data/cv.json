@@ -42,7 +42,7 @@
     {
       "name": "Cliente: Kreta",
       "position": "Desarrollador Full Stack Freelance",
-      "url": "https://resplendent-lolly-253b93.netlify.app/",
+      "url": "https://kreta-web.netlify.app/",
       "startDate": "2024-04-01",
       "endDate": "2025-07-01",
       "summary": "Desarrollo del sitio para Kreta en colaboración con una responsable de gestión de contenidos. Implementación del diseño provisto por la diseñadora del cliente, con una interfaz completamente responsive y organización del proyecto mediante diagrama de componentes. Desarrollo de formularios reutilizables e integración con WhatsApp, Google Analytics y LeafletJS. Aplicación de estrategias de optimización de carga para un sitio con alto contenido gráfico y despliegue en producción orientado a captación de clientes.",
